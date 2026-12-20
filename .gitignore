@@ -1,0 +1,20 @@
+# Windows-generated files
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Local registry backups
+backups/
+*.reg
+
+# Generated release files
+/dist/
+/releases/
