@@ -2,15 +2,17 @@
 
 CursorDesign is a lightweight, user-scoped collection of animated cursor packs for Windows 10 and Windows 11. The universal installer discovers packs in `Design/`, so adding a compatible pack does not require changing the installer.
 
-## Cursor gallery
+## Cursor Gallery
 
-|                          Constellation                          |                          Ember                          |                          Glow                          |
-| :-------------------------------------------------------------: | :-----------------------------------------------------: | :----------------------------------------------------: |
-| <img src="Design/constellation-cursor/preview.gif" width="250"> | <img src="Design/ember-cursor/preview.gif" width="250"> | <img src="Design/glow-cursor/preview.gif" width="250"> |
+Browse the available cursor packs to view their animated previews and cursor files.
 
-|                          Neon                          |                          Pearl                          |
-| :----------------------------------------------------: | :-----------------------------------------------------: |
-| <img src="Design/neon-cursor/preview.gif" width="250"> | <img src="Design/pearl-cursor/preview.gif" width="250"> |
+| Cursor Pack   | Preview                                     |
+| ------------- | ------------------------------------------- |
+| Constellation | [View Design](Design/constellation-cursor/) |
+| Ember         | [View Design](Design/ember-cursor/)         |
+| Glow          | [View Design](Design/glow-cursor/)          |
+| Neon          | [View Design](Design/neon-cursor/)          |
+| Pearl         | [View Design](Design/pearl-cursor/)         |
 
 ## Install
 
