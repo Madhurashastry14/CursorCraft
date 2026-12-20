@@ -4,13 +4,13 @@ CursorDesign is a lightweight, user-scoped collection of animated cursor packs f
 
 ## Cursor gallery
 
-| Pack | Preview |
-| --- | --- |
-| Constellation | ![Constellation cursor preview](Design/constellation-cursor/preview.gif) |
-| Ember | ![Ember cursor preview](Design/ember-cursor/preview.gif) |
-| Glow | ![Glow cursor preview](Design/glow-cursor/preview.gif) |
-| Neon | ![Neon cursor preview](Design/neon-cursor/preview.gif) |
-| Pearl | ![Pearl cursor preview](Design/pearl-cursor/preview.gif) |
+|                          Constellation                          |                          Ember                          |                          Glow                          |
+| :-------------------------------------------------------------: | :-----------------------------------------------------: | :----------------------------------------------------: |
+| <img src="Design/constellation-cursor/preview.gif" width="250"> | <img src="Design/ember-cursor/preview.gif" width="250"> | <img src="Design/glow-cursor/preview.gif" width="250"> |
+
+|                          Neon                          |                          Pearl                          |
+| :----------------------------------------------------: | :-----------------------------------------------------: |
+| <img src="Design/neon-cursor/preview.gif" width="250"> | <img src="Design/pearl-cursor/preview.gif" width="250"> |
 
 ## Install
 
