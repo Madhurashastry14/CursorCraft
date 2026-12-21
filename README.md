@@ -11,6 +11,8 @@ Browse the available cursor packs to view their animated previews and cursor fil
 | Constellation | [View Design](Design/constellation-cursor/) |
 | Ember         | [View Design](Design/ember-cursor/)         |
 | Glow          | [View Design](Design/glow-cursor/)          |
+| Gyro          | [View Design](Design/gyro-cursor/)          |
+| Mercury       | [View Design](Design/mercury-cursor/)       |
 | Neon          | [View Design](Design/neon-cursor/)          |
 | Pearl         | [View Design](Design/pearl-cursor/)         |
 
