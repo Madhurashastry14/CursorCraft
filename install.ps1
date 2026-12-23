@@ -16,7 +16,7 @@ try {
     Write-Host '  Q. Quit'
 
     while ($true) {
-        $selection = (Read-Host 'Enter a number or Q').Trim()
+        $selection = (Read-Host 'Enter a number').Trim()
         if ($selection -match '^[Qq]$') {
             exit 0
         }

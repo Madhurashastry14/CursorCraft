@@ -1,6 +1,6 @@
-# CursorDesign
+# CursorCraft
 
-CursorDesign is a lightweight, user-scoped collection of animated cursor packs for Windows 10 and Windows 11. The universal installer discovers packs in `Design/`, so adding a compatible pack does not require changing the installer.
+CursorCraft is a lightweight, user-scoped collection of animated cursor packs for Windows 10 and Windows 11.
 
 ## Cursor Gallery
 
