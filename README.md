@@ -6,22 +6,22 @@ CursorCraft is a lightweight, user-scoped collection of animated cursor packs fo
 
 Browse the available cursor packs to view their animated previews and cursor files.
 
-| Cursor Pack   | Preview                                     |
-| ------------- | ------------------------------------------- |
-| Blue Flower   | [View Design](Design/blue-flower-cursor/)   |
-| Constellation | [View Design](Design/constellation-cursor/) |
-| Electric      | [View Design](Design/electric-cursor/)      |
-| Ember         | [View Design](Design/ember-cursor/)         |
-| Glow          | [View Design](Design/glow-cursor/)          |
-| Gyro          | [View Design](Design/gyro-cursor/)          |
-| Mercury       | [View Design](Design/mercury-cursor/)       |
-| Neon          | [View Design](Design/neon-cursor/)          |
-| Night Sky     | [View Design](Design/night-sky-cursor/)     |
-| Origami       | [View Design](Design/origami-cursor/)       |
-| Pearl         | [View Design](Design/pearl-cursor/)         |
-| Pink Flower   | [View Design](Design/pink-flower-cursor/)   |
-| Sword         | [View Design](Design/sword-cursor/)         |
-| Water         | [View Design](Design/water-cursor/)         |
+| Cursor Pack   | Preview                                                                                           |
+| ------------- | ------------------------------------------------------------------------------------------------- |
+| Blue Flower   | [![Blue Flower preview](Design/blue-flower-cursor/preview.gif)](Design/blue-flower-cursor/)       |
+| Constellation | [![Constellation preview](Design/constellation-cursor/preview.gif)](Design/constellation-cursor/) |
+| Electric      | [![Electric preview](Design/electric-cursor/preview.gif)](Design/electric-cursor/)                |
+| Ember         | [![Ember preview](Design/ember-cursor/preview.gif)](Design/ember-cursor/)                         |
+| Glow          | [![Glow preview](Design/glow-cursor/preview.gif)](Design/glow-cursor/)                            |
+| Gyro          | [![Gyro preview](Design/gyro-cursor/preview.gif)](Design/gyro-cursor/)                            |
+| Mercury       | [![Mercury preview](Design/mercury-cursor/preview.gif)](Design/mercury-cursor/)                   |
+| Neon          | [![Neon preview](Design/neon-cursor/preview.gif)](Design/neon-cursor/)                            |
+| Night Sky     | [![Night Sky preview](Design/night-sky-cursor/preview.gif)](Design/night-sky-cursor/)             |
+| Origami       | [![Origami preview](Design/origami-cursor/preview.gif)](Design/origami-cursor/)                   |
+| Pearl         | [![Pearl preview](Design/pearl-cursor/preview.gif)](Design/pearl-cursor/)                         |
+| Pink Flower   | [![Pink Flower preview](Design/pink-flower-cursor/preview.gif)](Design/pink-flower-cursor/)       |
+| Sword         | [![Sword preview](Design/sword-cursor/preview.gif)](Design/sword-cursor/)                         |
+| Water         | [![Water preview](Design/water-cursor/preview.gif)](Design/water-cursor/)                         |
 
 ## Install
 
